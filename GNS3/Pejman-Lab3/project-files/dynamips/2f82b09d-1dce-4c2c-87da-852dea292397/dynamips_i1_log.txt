@@ -1,0 +1,9 @@
+Dec 13 20:05:25.696 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Dec 13 20:05:25.696 HYPERVISOR: Started on IP = localhost, TCP port = 63773.
+Dec 13 20:05:26.040 HYPERVISOR: exec_cmd: hypervisor version 
+Dec 13 20:05:26.042 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\urmic\GNS3\projects\Pejman-Lab3\project-files\dynamips 
+Dec 13 20:05:26.049 GENERAL: working_dir=C:\Users\urmic\GNS3\projects\Pejman-Lab3\project-files\dynamips
+Dec 13 20:05:26.049 HYPERVISOR: exec_cmd: ethsw create Switch1 
+Dec 13 20:05:27.585 HYPERVISOR: exec_cmd: nio create_udp udp-a3bbd846-9bfe-4898-8562-971f0c7f9938 10000 127.0.0.1 10001 
+Dec 13 20:05:27.587 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-a3bbd846-9bfe-4898-8562-971f0c7f9938 
+Dec 13 20:05:27.617 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-a3bbd846-9bfe-4898-8562-971f0c7f9938 1 

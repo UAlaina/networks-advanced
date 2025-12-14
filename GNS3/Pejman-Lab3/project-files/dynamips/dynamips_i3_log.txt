@@ -1,0 +1,22 @@
+Dec 13 20:05:26.859 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Dec 13 20:05:26.860 HYPERVISOR: Started on IP = localhost, TCP port = 63788.
+Dec 13 20:05:27.348 HYPERVISOR: exec_cmd: hypervisor version 
+Dec 13 20:05:27.350 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\urmic\GNS3\projects\Pejman-Lab3\project-files\dynamips 
+Dec 13 20:05:27.351 GENERAL: working_dir=C:\Users\urmic\GNS3\projects\Pejman-Lab3\project-files\dynamips
+Dec 13 20:05:27.351 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\urmic\GNS3\projects\Pejman-Lab3\project-files\dynamips\1ab52720-0321-473a-b627-c2af6919e5ae 
+Dec 13 20:05:27.352 GENERAL: working_dir=C:\Users\urmic\GNS3\projects\Pejman-Lab3\project-files\dynamips\1ab52720-0321-473a-b627-c2af6919e5ae
+Dec 13 20:05:27.354 HYPERVISOR: exec_cmd: vm create ISP 2 c3725 
+Dec 13 20:05:27.354 VM: VM ISP created.
+Dec 13 20:05:27.355 HYPERVISOR: exec_cmd: vm set_con_tcp_port ISP 5004 
+Dec 13 20:05:27.356 HYPERVISOR: exec_cmd: c3725 get_mac_addr ISP 
+Dec 13 20:05:27.357 HYPERVISOR: exec_cmd: vm set_disk0 ISP 0 
+Dec 13 20:05:27.358 HYPERVISOR: exec_cmd: vm set_exec_area ISP 64 
+Dec 13 20:05:27.358 HYPERVISOR: exec_cmd: vm get_status ISP 
+Dec 13 20:05:27.360 HYPERVISOR: exec_cmd: vm set_idle_pc ISP 0x6026b804 
+Dec 13 20:05:27.361 HYPERVISOR: exec_cmd: vm set_ios ISP C:/Users/urmic/GNS3/images/IOS/c3725-adventerprisek9-mz.124-15.T10.image 
+Dec 13 20:05:27.362 HYPERVISOR: exec_cmd: c3725 set_mac_addr ISP c202.5804.0000 
+Dec 13 20:05:27.364 HYPERVISOR: exec_cmd: vm set_nvram ISP 256 
+Dec 13 20:05:27.365 HYPERVISOR: exec_cmd: vm set_ram ISP 256 
+Dec 13 20:05:27.951 HYPERVISOR: exec_cmd: nio create_udp udp-dbe4563e-579e-4cda-a2ac-f0438ecb2a40 10008 127.0.0.1 10009 
+Dec 13 20:05:28.233 HYPERVISOR: exec_cmd: vm slot_add_nio_binding ISP 0 0 udp-dbe4563e-579e-4cda-a2ac-f0438ecb2a40 
+Dec 13 20:05:28.233 HYPERVISOR: exec_cmd: vm get_status ISP 

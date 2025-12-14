@@ -1,0 +1,25 @@
+Dec 13 20:05:26.227 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Dec 13 20:05:26.228 HYPERVISOR: Started on IP = localhost, TCP port = 63783.
+Dec 13 20:05:26.701 HYPERVISOR: exec_cmd: hypervisor version 
+Dec 13 20:05:26.702 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\urmic\GNS3\projects\Pejman-Lab3\project-files\dynamips 
+Dec 13 20:05:26.703 GENERAL: working_dir=C:\Users\urmic\GNS3\projects\Pejman-Lab3\project-files\dynamips
+Dec 13 20:05:26.703 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\urmic\GNS3\projects\Pejman-Lab3\project-files\dynamips\2f82b09d-1dce-4c2c-87da-852dea292397 
+Dec 13 20:05:26.704 GENERAL: working_dir=C:\Users\urmic\GNS3\projects\Pejman-Lab3\project-files\dynamips\2f82b09d-1dce-4c2c-87da-852dea292397
+Dec 13 20:05:26.704 HYPERVISOR: exec_cmd: vm create R1 1 c3725 
+Dec 13 20:05:26.706 VM: VM R1 created.
+Dec 13 20:05:26.707 HYPERVISOR: exec_cmd: vm set_con_tcp_port R1 5003 
+Dec 13 20:05:26.707 HYPERVISOR: exec_cmd: c3725 get_mac_addr R1 
+Dec 13 20:05:26.708 HYPERVISOR: exec_cmd: vm set_disk0 R1 0 
+Dec 13 20:05:26.709 HYPERVISOR: exec_cmd: vm set_exec_area R1 64 
+Dec 13 20:05:26.710 HYPERVISOR: exec_cmd: vm get_status R1 
+Dec 13 20:05:26.710 HYPERVISOR: exec_cmd: vm set_idle_pc R1 0x6026b804 
+Dec 13 20:05:26.711 HYPERVISOR: exec_cmd: vm set_ios R1 C:/Users/urmic/GNS3/images/IOS/c3725-adventerprisek9-mz.124-15.T10.image 
+Dec 13 20:05:26.712 HYPERVISOR: exec_cmd: c3725 set_mac_addr R1 c201.4380.0000 
+Dec 13 20:05:26.713 HYPERVISOR: exec_cmd: vm set_nvram R1 256 
+Dec 13 20:05:26.714 HYPERVISOR: exec_cmd: vm set_ram R1 256 
+Dec 13 20:05:27.625 HYPERVISOR: exec_cmd: nio create_udp udp-ad8d2e9a-797c-473b-b4da-e970f924e17d 10002 127.0.0.1 10003 
+Dec 13 20:05:27.919 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R1 0 0 udp-ad8d2e9a-797c-473b-b4da-e970f924e17d 
+Dec 13 20:05:27.920 HYPERVISOR: exec_cmd: vm get_status R1 
+Dec 13 20:05:27.943 HYPERVISOR: exec_cmd: nio create_udp udp-5cd99ed0-1baf-49f0-8de2-c6e003d20c9c 10006 127.0.0.1 10007 
+Dec 13 20:05:27.946 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R1 0 1 udp-5cd99ed0-1baf-49f0-8de2-c6e003d20c9c 
+Dec 13 20:05:27.947 HYPERVISOR: exec_cmd: vm get_status R1 
